@@ -50,6 +50,11 @@
         <a href="payment.html" class="btn">Checkout</a>
       </div>
     </div>
+    <div class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
   </nav>
 
   <header>
@@ -66,10 +71,10 @@
   </header>
 
   <section class="new-content collection__container">
-    <img src="assets/polo.jpeg" alt="collection" />
-    <img src="assets/kidsjacket.jpeg" alt="collection" />
-    <img src="assets/wmknit.jpeg" alt="collection" />
-    <div class="collection__content">
+    <img src="assets/polo.jpeg" alt="collection" class="animate-on-scroll" />
+    <img src="assets/kidsjacket.jpeg" alt="collection" class="animate-on-scroll" />
+    <img src="assets/wmknit.jpeg" alt="collection" class="animate-on-scroll" />
+    <div class="collection__content animate-on-scroll">
       <h2 class="section__title">New Collection</h2>
       <p>#35 ITEMS</p>
       <h4>Available on Store</h4>
@@ -78,9 +83,9 @@
   </section>
 
   <section class="section__container sale__container">
-    <h2 class="section__title">On Sale</h2>
+    <h2 class="section__title animate-on-scroll">On Sale</h2>
     <div class="sale__grid">
-      <div class="sale__card">
+      <div class="sale__card animate-on-scroll">
         <img src="assets/manset.jpg" alt="sale" />
         <div class="sale__content">
           <p class="sale__subtitle">Man Set</p>
@@ -90,7 +95,7 @@
           <a href="katalog.html" class="btn sale__btn">SHOP NOW</a>
         </div>
       </div>
-      <div class="sale__card">
+      <div class="sale__card animate-on-scroll">
         <img src="assets/manbag.jpg" alt="sale" />
         <div class="sale__content">
           <p class="sale__subtitle">Bag's</p>
@@ -100,7 +105,7 @@
           <a href="katalog.html" class="btn sale__btn">SHOP NOW</a>
         </div>
       </div>
-      <div class="sale__card">
+      <div class="sale__card animate-on-scroll">
         <img src="assets/denimjacket.jpg" alt="sale" />
         <div class="sale__content">
           <p class="sale__subtitle">Jackets</p>
@@ -114,24 +119,24 @@
   </section>
 
   <section class="section__container musthave__container">
-    <h2 class="section__title">Must Have</h2>
+    <h2 class="section__title animate-on-scroll">Must Have</h2>
     <div class="musthave__grid">
-      <div class="musthave__card">
+      <div class="musthave__card animate-on-scroll">
         <img src="assets/wmbag.jpeg" alt="must have" />
         <h4>Greenlight Women's 2 in 1 Totebag   </h4>
         <p><del>Rp. 300.000</del> Rp. 259.000</p>
       </div>
-      <div class="musthave__card">
+      <div class="musthave__card animate-on-scroll">
         <img src="assets/oversize.jpeg" alt="must have" />
         <h4>Moutley White Oversize</h4>
         <p><del>Rp. 159.000</del> Rp.79.000</p>
       </div>
-      <div class="musthave__card">
+      <div class="musthave__card animate-on-scroll">
         <img src="assets/kidswmtshirt.jpeg" alt="must have" />
         <h4>Best Friends Girl T-Shirt</h4>
         <p><del>Rp. 89.000</del> Rp. 49.000</p>
       </div>
-      <div class="musthave__card">
+      <div class="musthave__card animate-on-scroll">
         <img src="assets/knit.jpeg" alt="must have" />
         <h4>Magin Olive 32 Knit Sweater</h4>
         <p><del>Rp. 199.000</del> Rp. 99.000</p>
@@ -141,9 +146,9 @@
 
   <section class="news">
     <div class="section__container news__container">
-      <h2 class="section__title">News From Us</h2>
+      <h2 class="section__title animate-on-scroll">News From Us</h2>
       <div class="news__grid">
-        <div class="news__card">
+        <div class="news__card animate-on-scroll">
           <img src="assets/story1.jpeg" alt="news" />
           <div class="news__details">
             <p>
@@ -159,7 +164,7 @@
             <a href="karafuru.html"><i class="ri-arrow-right-line"></i></a>
           </div>
         </div>
-        <div class="news__card">
+        <div class="news__card animate-on-scroll">
           <img src="assets/story2.jpg" alt="news" />
           <div class="news__details">
             <p>
@@ -175,7 +180,7 @@
             <a href="#"><i class="ri-arrow-right-line"></i></a>
           </div>
         </div>
-        <div class="news__card">
+        <div class="news__card animate-on-scroll">
           <img src="assets/story3.jpeg" alt="news" />
           <div class="news__details">
             <p>
@@ -197,22 +202,22 @@
   </section>
 
   <section class="section__container brands__container">
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-1.png" alt="brand" />
     </div>
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-2.png" alt="brand" />
     </div>
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-3.png" alt="brand" />
     </div>
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-4.png" alt="brand" />
     </div>
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-5.png" alt="brand" />
     </div>
-    <div class="brand__image">
+    <div class="brand__image animate-on-scroll">
       <img src="assets/brand-6.png" alt="brand" />
     </div>
   </section>
@@ -261,6 +266,105 @@
   </div>
 
   <script src="tambahan.js"></script>
+  <script>
+    // Hamburger menu toggle
+    document.addEventListener('DOMContentLoaded', function() {
+      const hamburger = document.querySelector('.hamburger');
+      const navLinks = document.querySelector('.nav__links');
+
+      if (hamburger) {
+        hamburger.addEventListener('click', function() {
+          hamburger.classList.toggle('active');
+          navLinks.classList.toggle('active');
+        });
+      }
+
+      // Close mobile menu when clicking on a link
+      const navLinksItems = document.querySelectorAll('.nav__links a');
+      navLinksItems.forEach(link => {
+        link.addEventListener('click', function() {
+          hamburger.classList.remove('active');
+          navLinks.classList.remove('active');
+        });
+      });
+
+      // Scroll animations using Intersection Observer
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -50px 0px'
+      };
+
+      const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('animated');
+            entry.target.style.opacity = '1';
+            entry.target.style.transform = 'translateY(0)';
+          }
+        });
+      }, observerOptions);
+
+      const animateElements = document.querySelectorAll('.animate-on-scroll');
+      animateElements.forEach((el, index) => {
+        el.style.opacity = '0';
+        el.style.transform = 'translateY(30px)';
+        el.style.transition = `opacity 0.6s ease-out ${index * 0.1}s, transform 0.6s ease-out ${index * 0.1}s`;
+        observer.observe(el);
+      });
+
+      // Header animation on load
+      const headerContent = document.querySelector('.header__content');
+      const headerImage = document.querySelector('.header__image');
+      
+      if (headerContent) {
+        headerContent.classList.add('fade-in-left');
+      }
+      
+      if (headerImage) {
+        headerImage.classList.add('fade-in-right');
+      }
+
+      // Add ripple effect to buttons
+      const buttons = document.querySelectorAll('.btn');
+      buttons.forEach(button => {
+        button.addEventListener('click', function(e) {
+          let x = e.clientX - e.target.getBoundingClientRect().left;
+          let y = e.clientY - e.target.getBoundingClientRect().top;
+          
+          let ripples = document.createElement('span');
+          ripples.style.left = x + 'px';
+          ripples.style.top = y + 'px';
+          this.appendChild(ripples);
+          
+          setTimeout(() => {
+            ripples.remove();
+          }, 1000);
+        });
+      });
+
+      // Smooth scroll for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start'
+            });
+          }
+        });
+      });
+
+      // Add parallax effect to header image
+      window.addEventListener('scroll', function() {
+        const scrolled = window.pageYOffset;
+        if (headerImage) {
+          headerImage.style.transform = `translateY(${scrolled * 0.3}px)`;
+        }
+      });
+    });
+  </script>
 </body>
 
 </html>
